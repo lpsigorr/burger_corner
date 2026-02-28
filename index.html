@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Corner – Premium Burgers in Tervuren</title>
+  <meta name="description" content="Premium burgers made with fresh potato buns and homemade truffle mayo. Dine-in & Takeaway in Tervuren, Belgium. Open daily 12:00–22:00." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#hero">
+        <span class="nav__logo-icon">🍔</span>
+        <span>Burger Corner</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="nav__cta" href="tel:0471590488">Call Now</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:0471590488" class="btn btn--primary">📞 Call Now</a>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" id="heroBg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content reveal">
+      <div class="hero__badge">
+        <span class="stars">★★★★★</span>
+        <span class="badge-text">5.0 · 82 Reviews</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="title-line">Premium</span>
+        <span class="title-line accent">Burgers.</span>
+      </h1>
+      <p class="hero__tagline">Simple Ingredients. Real Taste.</p>
+      <div class="hero__actions">
+        <a href="tel:0471590488" class="btn btn--primary glow">📞 Call Now</a>
+        <a href="https://maps.google.com/?q=Steenweg+op+Brussel+56,+3080+Tervuren" target="_blank" rel="noopener" class="btn btn--outline">📍 Get Directions</a>
+      </div>
+      <p class="hero__hours">Open Daily · 12:00 – 22:00 · Dine-in & Takeaway</p>
+    </div>
+    <div class="hero__scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__img-wrap">
+            <div class="about__img-placeholder">
+              <div class="burger-illustration">
+                <div class="bun-top"></div>
+                <div class="lettuce"></div>
+                <div class="tomato"></div>
+                <div class="patty"></div>
+                <div class="cheese"></div>
+                <div class="sauce"></div>
+                <div class="bun-bottom"></div>
+              </div>
+            </div>
+            <div class="about__badge-float">
+              <span class="badge-num">5.0</span>
+              <span class="badge-label">★ Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__text reveal">
+          <p class="section__eyebrow">Our Story</p>
+          <h2 class="section__title">Crafted With <span class="accent">Passion</span></h2>
+          <p class="about__body">
+            At Burger Corner, we believe a great burger starts with honest ingredients. Every patty is freshly pressed, every sauce is made in-house — including our crowd-favourite <strong>truffle mayo</strong> — and every burger is served on a pillowy <strong>potato bun</strong> that customers simply can't stop talking about.
+          </p>
+          <p class="about__body">
+            No shortcuts. No frozen shortcuts. Just real burgers made with care, served daily from our corner in Tervuren. Come hungry, leave happy.
+          </p>
+          <div class="about__pillars">
+            <div class="pillar">
+              <span class="pillar__icon">🥬</span>
+              <span>Fresh Daily</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">🍄</span>
+              <span>Truffle Mayo</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">🍞</span>
+              <span>Potato Bun</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">❤️</span>
+              <span>Made With Care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MENU ─── -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Signature Burgers</p>
+        <h2 class="section__title">Our <span class="accent">Favourites</span></h2>
+        <p class="section__sub">Each burger is built to order — your way.</p>
+      </div>
+      <div class="menu__grid">
+
+        <article class="menu-card reveal">
+          <div class="menu-card__top">
+            <div class="menu-card__emoji">🍔</div>
+            <span class="menu-card__price">€12</span>
+          </div>
+          <h3 class="menu-card__name">Classic Corner</h3>
+          <p class="menu-card__desc">The original. Juicy beef patty, crisp lettuce, fresh tomato, pickles, and our signature corner sauce on a toasted potato bun.</p>
+          <div class="menu-card__tags">
+            <span>Bestseller</span>
+            <span>Potato Bun</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal menu-card--featured">
+          <div class="menu-card__badge">Chef's Pick</div>
+          <div class="menu-card__top">
+            <div class="menu-card__emoji">🍄</div>
+            <span class="menu-card__price">€14</span>
+          </div>
+          <h3 class="menu-card__name">Truffle Smash</h3>
+          <p class="menu-card__desc">Smashed beef patty, caramelised onions, aged gouda, and a generous drizzle of our famous homemade truffle mayo.</p>
+          <div class="menu-card__tags">
+            <span>Truffle Mayo</span>
+            <span>Fan Favourite</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card__top">
+            <div class="menu-card__emoji">🔥</div>
+            <span class="menu-card__price">€16</span>
+          </div>
+          <h3 class="menu-card__name">Double Corner</h3>
+          <p class="menu-card__desc">Two stacked smash patties, double cheese, double sauce. For when one patty just isn't enough.</p>
+          <div class="menu-card__tags">
+            <span>Double Stack</span>
+            <span>Go Big</span>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card__top">
+            <div class="menu-card__emoji">🌶️</div>
+            <span class="menu-card__price">€13</span>
+          </div>
+          <h3 class="menu-card__name">Spicy Fire</h3>
+          <p class="menu-card__desc">Jalapeños, pepper jack cheese, sriracha aioli, and crispy onion strings — for the heat seekers in the house.</p>
+          <div class="menu-card__tags">
+            <span>Spicy</span>
+            <span>Bold Flavour</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── REVIEWS ─── -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">What People Say</p>
+        <h2 class="section__title">5.0 <span class="accent">★★★★★</span></h2>
+        <p class="section__sub">82 reviews · Google Maps</p>
+      </div>
+      <div class="reviews__grid">
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__avatar">S</div>
+            <div>
+              <p class="review-card__name">Sarah D.</p>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-card__text">"The burger was absolutely incredible! I keep thinking about the truffle mayo and that soft potato bun. Nothing else in Tervuren comes close."</p>
+          <span class="review-card__date">2 weeks ago</span>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background: #e07b39;">M</div>
+            <div>
+              <p class="review-card__name">Marc V.</p>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-card__text">"Very tasty burgers and the staff are genuinely helpful and friendly. Went for the Truffle Smash and it absolutely delivered. Will be back every week."</p>
+          <span class="review-card__date">1 month ago</span>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background: #5a8a5a;">L</div>
+            <div>
+              <p class="review-card__name">Lena K.</p>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-card__text">"High quality ingredients, you can taste the difference immediately. Friendly service and a great atmosphere. Hidden gem in Tervuren — highly recommend!"</p>
+          <span class="review-card__date">3 weeks ago</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Find Us</p>
+        <h2 class="section__title">Come Visit <span class="accent">Us</span></h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <div class="info-block">
+            <span class="info-block__icon">📍</span>
+            <div>
+              <p class="info-block__label">Address</p>
+              <p class="info-block__value">Steenweg op Brussel 56<br/>3080 Tervuren, Belgium</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-block__icon">🕐</span>
+            <div>
+              <p class="info-block__label">Opening Hours</p>
+              <p class="info-block__value">Monday – Sunday<br/>12:00 – 22:00</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-block__icon">📞</span>
+            <div>
+              <p class="info-block__label">Phone</p>
+              <p class="info-block__value"><a href="tel:0471590488">0471 59 04 88</a></p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-block__icon">🍽️</span>
+            <div>
+              <p class="info-block__label">Dining Options</p>
+              <p class="info-block__value">Dine-in & Takeaway</p>
+            </div>
+          </div>
+          <div class="contact__actions">
+            <a href="tel:0471590488" class="btn btn--primary glow">📞 Call Now</a>
+            <a href="https://maps.google.com/?q=Steenweg+op+Brussel+56,+3080+Tervuren" target="_blank" rel="noopener" class="btn btn--outline">📍 Directions</a>
+          </div>
+        </div>
+        <div class="contact__map reveal">
+          <iframe
+            title="Burger Corner Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2518.1234567890!2d4.5157!3d50.8234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3db8c0f7bffff%3A0x0!2sSteenweg+op+Brussel+56%2C+3080+Tervuren!5e0!3m2!1sen!2sbe!4v1700000000000"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="nav__logo-icon">🍔</span>
+          <span class="footer__name">Burger Corner</span>
+        </div>
+        <p class="footer__copy">© 2025 Burger Corner · Tervuren, Belgium · All rights reserved.</p>
+        <div class="footer__rating">
+          <span class="stars">★★★★★</span>
+          <span>5.0 on Google</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── MOBILE STICKY CTA ─── -->
+  <div class="mobile-sticky" id="mobileSticky">
+    <a href="tel:0471590488" class="btn btn--primary glow">📞 Call to Order</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
